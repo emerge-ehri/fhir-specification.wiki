@@ -54,27 +54,5 @@ We use `SemVer`_ for versioning. For the versions available, see the `tags on th
 .. _SemVer: http://semver.org/
 .. _tags on this repository: https://github.com/emerge-ehri/fhir-specification/tags
 
-Authors
----------
-
-* **Larry Babb** - *Initial work* - `Broad Institute <https://www.broadinstitute.org/>`_
-* **Mullai Murugan** - *Initial work* - `BCM-HGSC <https://www.hgsc.bcm.edu/>`_
-
-**TBD** See also the list of `contributors <https://github.com/emerge-ehri/fhir-specification/contributors>`_ who participated in this project.
-
-License
----------
-
-This project is licensed under the MIT License - see the `LICENSE.md <LICENSE.md>`_ file for details
-
-Acknowledgments
------------------
-
-* HL7 CG Working Group - FHIR CG IG
-* etc
 
 
-.. |docs| image:: https://readthedocs.org/projects/emerge-fhir-spec/badge/?version=latest
-    :alt: Documentation Status
-    :scale: 100%
-    :target: https://emerge-fhir-spec.readthedocs.io/en/latest/?badge=latest
